@@ -202,60 +202,58 @@
 
 <script>
 const DATA = [
-  { block:"Warm Up", exercises:[
-    { name:"Elevated Pigeon", meta:"10 reps", video:"https://youtube.com/shorts/LJ8TIGQ7q9Q", rest:30, sets:[
+  { block:"Warm Up / Activation", exercises:[
+    { name:"Wall Slides", meta:"10 reps x 1-2", video:"https://youtube.com/shorts/i_0zLUcE-zk", rest:30, sets:[
+      {reps:"10",weight:""},{reps:"10",weight:""}
+    ]},
+    { name:"Thoracic Extension", meta:"5 reps x 1-2", video:"https://youtube.com/shorts/EOHei8z22fY", rest:30, sets:[
+      {reps:"5",weight:""},{reps:"5",weight:""}
+    ]},
+    { name:"Lat Stretch", meta:"30s x 1-2", video:"https://youtube.com/shorts/_q_Y5jElgrU", rest:30, sets:[
+      {reps:"30s",weight:""},{reps:"30s",weight:""}
+    ]},
+    { name:"KB Stability Press", meta:"10 reps x 1", video:"https://youtube.com/shorts/PDVTbKBXAl4", rest:30, sets:[
       {reps:"10",weight:""}
     ]},
-    { name:"Banded Hip Distraction", meta:"1 min", video:"https://youtube.com/shorts/bHcEwmu9XaA", rest:30, sets:[
-      {reps:"1 min",weight:""}
-    ]},
-    { name:"Banded Hip Samsons", meta:"1 min", video:"https://youtube.com/shorts/rbiFrEXtPJ8", rest:30, sets:[
-      {reps:"1 min",weight:""}
+    { name:"Wrist Extension Stretch", meta:"30s x 1", video:"https://youtube.com/shorts/UjJS3kilfoY", rest:30, sets:[
+      {reps:"30s",weight:""}
     ]},
   ]},
-  { block:"Compound", exercises:[
-    { name:"Rack Pull", meta:"60x10 warm up, then 5s up to 120kg @ RPE 10", video:"https://youtu.be/9vYBWV5OeKg", rest:150, sets:[
-      {reps:"10",weight:"60"},{reps:"5",weight:"80"},{reps:"5",weight:"90"},{reps:"5",weight:"100"},{reps:"5",weight:"120"}
-    ]},
-    { name:"SL Press", meta:"8/side x3 @ RPE 10", video:"https://youtube.com/shorts/rjv2ESVb2rM", rest:120, sets:[
-      {reps:"8/side",weight:""},{reps:"8/side",weight:""},{reps:"8/side",weight:""}
-    ]},
-    { name:"Quad Extension", meta:"20, 15, 12, 10", video:"https://youtube.com/shorts/iQ92TuvBqRo", rest:75, sets:[
-      {reps:"20",weight:""},{reps:"15",weight:""},{reps:"12",weight:""},{reps:"10",weight:""}
+  { block:"Bodyweight", exercises:[
+    { name:"Deficit Push Up", meta:"10 tempo reps x 1", video:"https://youtube.com/shorts/pd8LbJ5-r3E", rest:60, sets:[
+      {reps:"10",weight:""}
     ]},
   ]},
-  { block:"Hypertrophy", exercises:[
-    { name:"Bayesian Cable Curl", meta:"8-12 x2 @ RPE 10", video:"https://youtube.com/shorts/EhC6ejgDGF0", rest:75, sets:[
-      {reps:"8-12",weight:""},{reps:"8-12",weight:""}
+  { block:"Complex · 3 rounds @ 30-45kg", exercises:[
+    { name:"Front Rack Elbow Rotation", meta:"10/side x 3", video:"https://youtu.be/9iE9Qex0fFM", rest:30, sets:[
+      {reps:"10/side",weight:"30"},{reps:"10/side",weight:""},{reps:"10/side",weight:""}
     ]},
-    { name:"Overhead Tricep Extension", meta:"8-12 x2 @ RPE 10", video:"https://youtube.com/shorts/-b62OqQErsw", rest:75, sets:[
-      {reps:"8-12",weight:""},{reps:"8-12",weight:""}
+    { name:"Clean Grip Upright Row", meta:"10 reps x 3", video:"https://youtu.be/_yzt0nvKydU", rest:30, sets:[
+      {reps:"10",weight:"30"},{reps:"10",weight:""},{reps:"10",weight:""}
     ]},
-  ]},
-  { block:"Single Arm", exercises:[
-    { name:"Hammer Curl", meta:"8-12 x2 @ RPE 10", video:"https://youtube.com/shorts/cR2yNeMt1Xo", rest:75, sets:[
-      {reps:"8-12",weight:""},{reps:"8-12",weight:""}
-    ]},
-    { name:"Alt DB Curl", meta:"8-12 x2 @ RPE 10", video:"https://youtube.com/shorts/NNWhBBnvPd8", rest:75, sets:[
-      {reps:"8-12",weight:""},{reps:"8-12",weight:""}
+    { name:"Hang Muscle Clean", meta:"5 reps x 3", video:"https://youtu.be/TCxGB9NExt0", rest:90, sets:[
+      {reps:"5",weight:"30"},{reps:"5",weight:""},{reps:"5",weight:""}
     ]},
   ]},
-  { block:"Shoulder", exercises:[
-    { name:"Incline DB Y Raises", meta:"10x3", video:"https://youtube.com/shorts/yIY7kxpbnZ4", rest:60, sets:[
-      {reps:"10",weight:""},{reps:"10",weight:""},{reps:"10",weight:""}
+  { block:"Strength", exercises:[
+    { name:"Bench Press", meta:"10 / 8 / 6 / 4 @ 40-55kg", video:"https://youtube.com/shorts/XjrsqShr-Ic", rest:120, sets:[
+      {reps:"10",weight:"40"},{reps:"8",weight:"45"},{reps:"6",weight:"50"},{reps:"4",weight:"55"}
     ]},
   ]},
   { block:"Accessories", exercises:[
-    { name:"Wrist Curls", meta:"10x2", video:"https://youtu.be/3VLTzIrnb5g", rest:45, sets:[
-      {reps:"10",weight:""},{reps:"10",weight:""}
+    { name:"SA Pendlay Row", meta:"10/side x 2 @ 22-25kg", video:"https://youtube.com/shorts/RTY5DiuZIyA", rest:60, sets:[
+      {reps:"10/side",weight:"22"},{reps:"10/side",weight:"25"}
     ]},
-    { name:"Wrist Extensions", meta:"10x2", video:"https://youtube.com/shorts/xENVg7RX_O8", rest:45, sets:[
+    { name:"Drop Catch Curls", meta:"10 reps x 3", video:"https://youtube.com/shorts/b8FDzdkSh7U", rest:60, sets:[
+      {reps:"10",weight:""},{reps:"10",weight:""},{reps:"10",weight:""}
+    ]},
+    { name:"Grip Strength", meta:"10 reps x 2 @ 15-20s", video:"https://youtu.be/X1_E-n1pqXc", rest:45, sets:[
       {reps:"10",weight:""},{reps:"10",weight:""}
     ]},
   ]},
 ];
 
-const STORAGE_KEY = "session_log_state_v3";
+const STORAGE_KEY = "session_log_state_v4";
 let state = null;
 
 function buildInitialState(){
